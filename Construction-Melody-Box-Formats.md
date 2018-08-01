@@ -5,8 +5,9 @@ From Size Info:
 
     Strip Number:
         00 = Sound, 01 = Music, 02 = Pattern
+    Strip Total Size does NOT count the preview image.
 
-# Common
+# Preview Image (Common to all types)
     Offset - Size      - Description
     ---------------------------------------------
     0x0030 - 32 bytes  - 16-bit Color Palette
