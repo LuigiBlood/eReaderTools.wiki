@@ -1,6 +1,8 @@
 # Header
 Check header info here: http://problemkaputt.de/gbatek.htm#gbacartereaderdataformat
+
 From Size Info:
+
     Strip Number:
         00 = Sound, 01 = Music, 02 = Pattern
 
