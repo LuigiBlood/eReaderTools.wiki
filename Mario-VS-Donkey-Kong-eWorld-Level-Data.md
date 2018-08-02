@@ -21,4 +21,12 @@ Checksum is the sum of all little endian 16-bit words from all the data includin
 
 # Level Data
 
-    Unknown
+    0x0000 - 4 bytes - Unknown
+    0x0004 - 2 bytes - Unknown
+    0x0006 - 1 byte  - Removed
+    0x0007 - 2 bytes - Unknown
+    0x0009 - 2 bytes - Level Width
+    0x000B - 2 bytes - Level Height?
+    0x000D - 1 byte  - Removed
+    0x000E - 2 bytes - Level Height?
+    ...
