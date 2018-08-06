@@ -33,4 +33,18 @@ Checksum is the sum of all little endian 16-bit words from all the data includin
 
 The level data is decompressed directly to WRAM, meaning that a copy paste of a level made from WRAM should be enough.
 
-    TODO WRAM Doc
+    0x0000 - 2 bytes - ???
+    0x0002 - 2 bytes - ???
+    0x0004 - 2 bytes - Level Width (in pixels)
+    0x0008 - 2 bytes - Level Height (in pixels)
+    0x000A - 2 bytes - ???
+    0x000C - Object Data
+
+## Object Data
+
+Object Data format is as follows:
+
+    OOOO XX YY
+    OOOO = Object ID
+    XX = X Position
+    YY = Y Position
