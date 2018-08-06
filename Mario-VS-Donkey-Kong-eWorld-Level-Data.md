@@ -33,8 +33,8 @@ Checksum is the sum of all little endian 16-bit words from all the data includin
 
 The level data is decompressed directly to WRAM, meaning that a copy paste of a level made from WRAM should be enough.
 
-    0x0000 - 2 bytes - ???
-    0x0002 - 2 bytes - ???
+    0x0000 - 2 bytes - Background X Shift (in pixels)
+    0x0002 - 2 bytes - Background Y Shift (in pixels)
     0x0004 - 2 bytes - Level Width (in pixels)
     0x0006 - 2 bytes - Level Height (in pixels)
     0x0008 - 2 bytes - ???
