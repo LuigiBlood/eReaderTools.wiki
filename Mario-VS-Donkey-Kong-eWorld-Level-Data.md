@@ -6,13 +6,8 @@ Every word is little endian unless otherwise noted.
     -----------------------------------------
     0x0000 - 4 bytes  - Checksum + 1
     0x0004 - 2 bytes  - Level Data Size
-    0x0008 - 1 byte   - Color (0 to 5)
-                          0 = Dark Blue
-                          1 = Lime Green
-                          2 = Orange
-                          3 = Magenta
-                          4 = Blue
-                          5 = Purple
+    0x0008 - 1 byte   - World (0 to 5)
+                           Sets background and tileset.
     0x0009 - 1 byte   - Level Type (Sets Intro and Time?)
     0x000B - 1 byte   - Music ID
     0x000C - 2 bytes  - Level Data Size
