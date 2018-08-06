@@ -5,13 +5,15 @@ Every word is little endian unless otherwise noted.
     Offset - Size     - Description
     -----------------------------------------
     0x0000 - 4 bytes  - Checksum + 1
-    0x0004 - 2 bytes  - Level Data Size
-    0x0008 - 1 byte   - World Type (0 to 5)
+    0x0004 - 2 bytes  - Level Data Size (4 bytes?)
+    0x0008 - 1 byte   - World Theme (0 to 5)
                            Sets background and tileset.
-    0x0009 - 1 byte   - Level Type
+    0x0009 - 1 byte   - Level Setup
                            (Sets Intro and Time?)
+    0x000A - 1 byte   - ???
     0x000B - 1 byte   - Music ID
     0x000C - 2 bytes  - Level Data Size
+    0x000E - 2 bytes  - ???
     0x0010 - 32 bytes - Level Name (ASCII for USA, Shift-JIS for JPN)
     0x0020 - 4 bytes  - Settings (X0 00 00 00)
                            X = Skill (0 to 2)
