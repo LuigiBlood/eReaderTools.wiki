@@ -36,7 +36,8 @@ The level data is decompressed directly to WRAM, meaning that a copy paste of a 
     0x0000 - 2 bytes - ???
     0x0002 - 2 bytes - ???
     0x0004 - 2 bytes - Level Width (in pixels)
-    0x0008 - 2 bytes - Level Height (in pixels)
+    0x0006 - 2 bytes - Level Height (in pixels)
+    0x0008 - 2 bytes - ???
     0x000A - 2 bytes - ???
     0x000C - Object Data
 
