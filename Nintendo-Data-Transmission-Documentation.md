@@ -4,8 +4,8 @@
 FEFE - Start Signal
 SSFF - FF = Frame Counter
        SS = Receiver Success (bit0 = Master, bit1 = Slave)
-XXXX - Inverse Checksum
-SSSS - Command
+XXXX - NOT(16-bit Checksum + 0xC)
+CCCC - Command
 
 Parent (Game)
 XX01 - Ask e-Reader presence
