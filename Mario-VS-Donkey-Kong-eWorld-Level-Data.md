@@ -15,13 +15,13 @@ Every word is little endian unless otherwise noted.
     0x000C - 2 bytes  - Level Data Size
     0x000E - 2 bytes  - ???
     0x0010 - 32 bytes - Level Name (ASCII for USA, Shift-JIS for JPN)
-    0x0020 - 4 bytes  - Settings (X0 00 00 00)
+    0x0030 - 4 bytes  - Settings (X0 00 00 00)
                            X = Skill (0 to 2)
 
     (Unique to Japanese Level Cards)
-    0x0024 - 32 bytes - ???
+    0x0034 - 32 bytes - ???
     
-    0x0024 (USA) or 0x0034 (JPN) - GBA LZ77 Compressed Level Data
+    0x0034 (USA) or 0x0054 (JPN) - GBA LZ77 Compressed Level Data
 
 ## Checksum Calculation
 
