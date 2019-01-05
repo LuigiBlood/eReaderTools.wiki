@@ -28,7 +28,7 @@ Child (e-Reader):
 0005 - Acknowledge Presence
 0006 - Acknowledge Presence (Ready?)
 XX07 - Send Data
-XX08 - Send Data (Last Packet) (or Done?)
+XX08 - Send Data (Last Data Transmission Packet)
        <Data Size>
        <Data>
        0000
