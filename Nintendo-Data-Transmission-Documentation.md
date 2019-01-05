@@ -1,6 +1,5 @@
 ```
-12 hwords minimum
-
+Start:
     FEFE - Start Signal
 Header:
     SSFF - FF = Frame Counter
