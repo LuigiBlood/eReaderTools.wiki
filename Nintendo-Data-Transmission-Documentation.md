@@ -2,9 +2,10 @@
 12 hwords minimum
 
 FEFE - Start Signal
-XXXX - Sync
-XXXX - Sync Complement
-SSSS - Status
+SSFF - FF = Frame Counter
+       SS = Receiver Success (bit0 = Master, bit1 = Slave)
+XXXX - Inverse Checksum
+SSSS - Command
 
 Parent (Game)
 XX01 - Ask e-Reader presence
