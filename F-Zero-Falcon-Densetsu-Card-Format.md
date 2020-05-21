@@ -18,5 +18,5 @@ Changing the value changes the course's aesthetic and name.
 ### Course Data
 Course Data is a grid of 16x16, each byte represents a block of track.
 - `00` : Empty
-- `20` : ┌ Smooth Turn
-- `33` : Boost (East)
+- `20` : ┌ Smooth Turn (2x2)
+- `33` : Boost (East) (1x1?)
