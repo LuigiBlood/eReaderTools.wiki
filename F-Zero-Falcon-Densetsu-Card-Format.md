@@ -16,7 +16,12 @@ Changing the value changes the course's aesthetic and name.
 - `08` : Lightning
 
 ### Course Data
-Course Data is a grid of 16x16, each byte represents a block of track.
-- `00` : Empty
-- `20` : ┌ Smooth Turn (2x2)
-- `33` : Boost (East) (1x1?)
+Course Data is a grid of 16x16, each byte represents a block of track. 
+When a track block is bigger than 1x1, it is inputted from the top left.
+
+- `00` : `1x1` : Empty
+- `20` : `2x2` : ╭ Smooth Turn (Down - Right)
+- `21` : `2x2` : ╮ Smooth Turn (Down - Left)
+- `22` : `2x2` : ╯ Smooth Turn (Up - Left)
+- `23` : `2x2` : ╰ Smooth Turn (Up - Right)
+- `33` : `1x1` : Boost (East)
