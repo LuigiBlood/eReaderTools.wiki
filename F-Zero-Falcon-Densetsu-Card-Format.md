@@ -28,6 +28,8 @@ Changing the value changes the course's aesthetic and name.
 Course Data is a grid of 16x16, each byte represents a block of track. 
 When a track block is bigger than 1x1, it is inputted from the top left.
 
+`805DCAAD` - Block Size Info (Horizontal then Vertical, and so on)
+
 - `00` : `1x1` : Empty
 - `01` : `1x1` : Start (to North)
 - `02` : `2x5` : Vertical Road & Pit on Right Side
