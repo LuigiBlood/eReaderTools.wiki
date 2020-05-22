@@ -29,6 +29,7 @@ When a track block is bigger than 1x1, it is inputted from the top left.
 
 - `00` : `1x1` : Empty
 - `01` : `1x1` : Start (to North)
+- `02` : `2x5` : Vertical Road & Pit on Right Side
 - `03` : `2x2` : ┌ Angled Turn (Down - Right)
 - `05` : `1x1` : Horizontal Road
 - `06` : `1x1` : Vertical Road
