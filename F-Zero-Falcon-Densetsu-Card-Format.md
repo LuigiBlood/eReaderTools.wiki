@@ -1,4 +1,5 @@
-Cards are Z80 programs containing the data.
+Cards are Z80 programs containing the data.  
+`02008D70` - e-Card Course Data (can be edited freely)
 
 ## Course Card Format
 ### Overall
