@@ -1,3 +1,15 @@
+# Extra
+
+Unencrypted safe GameShark codes for enabling eWorld in MvDK (US and Japanese)
+
+    //Enable eWorld
+    D3000020 00000003
+    03000062 00000001
+    //Press L+R in Add Level menu to access the secret menu
+    E002001A 03000020
+    D3001341 00000003
+    034E09C4 0000001C
+
 # Header
 
 Every word is little endian unless otherwise noted.
